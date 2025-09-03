@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter Shipping Address</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+        header, nav {
+            text-align: center;
+            padding: 1rem;
+            background-color: #2A9D8F;
+            color: white;
+        }
+        .address-container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 1rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .address-container h1 {
+            margin: 0 0 1.5rem;
+            text-align: center;
+            font-size: 2rem;
+            color: #333;
+        }
+        .address-section {
+            margin-bottom: 1rem;
+        }
+        .address-section label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+            color: #555;
+        }
+        .address-section input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        .btn-confirm {
+            background-color: #E76F51;
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            display: block;
+            margin: 1.5rem auto 0;
+            text-align: center;
+        }
+        .btn-confirm:hover {
+            background-color: #d45a3f;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Shipping Address</h1>
+        <nav>
+            <a href="homepage.html" style="color: white; text-decoration: none; margin-right: 1rem;">Home</a>
+            <a href="projectproduct.html" style="color: white; text-decoration: none; margin-right: 1rem;">Products</a>
+            <a href="wishlist.html" style="color: white; text-decoration: none;">Wishlist</a>
+        </nav>
+    </header>
+    <div class="address-container">
+        <form action="checkout.html" method="GET">
+            <h1>Enter Your Details</h1>
+            <div class="address-section">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+            </div>
+            <div class="address-section">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="Enter your email">
+            </div>
+            <div class="address-section">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+            </div>
+            <div class="address-section">
+                <label for="address">Hostel</label>
+                <input type="text" id="address" name="address" required placeholder="Enter your hostel name">
+            </div>
+            <div class="address-section">
+                <label for="city">Room</label>
+                <input type="text" id="city" name="city" required placeholder="Enter your room number">
+            </div>
+            <div class="address-section">
+                <label for="state">Section & Year</label>
+                <input type="text" id="state" name="state" required placeholder="Enter your section and year">
+            </div>
+            <button type="submit" class="btn-confirm">Submit Address</button>
+        </form>
+    </div>
+</body>
+</html>
